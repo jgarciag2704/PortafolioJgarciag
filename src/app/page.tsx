@@ -4,7 +4,7 @@ import { Hero } from "@/components/Hero";
 import { BentoGrid } from "@/components/BentoGrid";
 import { ProjectCard } from "@/components/ProjectCard";
 import { motion } from "framer-motion";
-import { Briefcase, Code, Mail, User, Zap } from "lucide-react";
+import { Briefcase, Code, Mail, User, Zap, MessageCircle } from "lucide-react";
 
 export default function Home() {
   const projects = [
@@ -164,8 +164,8 @@ export default function Home() {
             {experience.map((exp, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
                 className="relative pl-8 border-l border-accent/30"
               >
                 <div className="absolute w-3 h-3 bg-accent rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,242,255,0.8)]" />
@@ -220,11 +220,13 @@ export default function Home() {
         </p>
 
         <a
-          href="mailto:jgarciag2704@gmail.com"
+          href="https://wa.me/524611086760?text=Hola%20José%2C%20vi%20tu%20portafolio%20y%20me%20gustaría%20platicar%20sobre%20un%20proyecto."
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center gap-3 px-10 py-5 bg-accent text-black font-bold rounded-full hover:scale-105 transition-transform shadow-[0_0_30px_rgba(0,242,255,0.3)]"
         >
-          <Mail className="w-5 h-5" />
-          Contactar
+          <MessageCircle className="w-5 h-5" />
+          Contactar por WhatsApp
         </a>
 
         <div className="mt-20 text-xs font-mono text-slate-600 tracking-[0.5em] uppercase">

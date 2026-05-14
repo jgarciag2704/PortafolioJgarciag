@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ChevronRight, Cpu, Database, Layout } from "lucide-react";
+import { Cpu, Database, Layout } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export const Hero = () => {
@@ -12,7 +12,6 @@ export const Hero = () => {
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary/10 rounded-full blur-[120px] animate-pulse delay-700" />
 
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
         className="z-10 text-center max-w-4xl"
@@ -35,23 +34,6 @@ export const Hero = () => {
           Desde arquitecturas web modernas hasta análisis avanzado de datos y sistemas de escritorio.
         </p>
 
-        <div className="flex flex-wrap items-center justify-center gap-4">
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="px-8 py-4 rounded-full bg-white text-black font-semibold flex items-center gap-2 transition-all hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]"
-          >
-            Explorar Protocolos <ChevronRight className="w-4 h-4" />
-          </motion.button>
-          
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="px-8 py-4 rounded-full bg-transparent border border-white/10 text-white font-semibold flex items-center gap-2 backdrop-blur-sm hover:bg-white/5 transition-all"
-          >
-            Ver Repositorio
-          </motion.button>
-        </div>
       </motion.div>
 
       {/* Floating Specs */}
